@@ -13,7 +13,7 @@
       "name": "productdesigner",
       "source": {
         "type": "url",
-        "repo": "https://github.com/Product-Designs/productdesigner.git"
+        "url": "https://github.com/Product-Designs/productdesigner.git"
       },
       "description": "A set of skills to assist with product design tasks and workflows, including best practices, templates, and guidance for creating high-quality designs.",
       "version": "1.0.0",
