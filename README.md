@@ -9,7 +9,7 @@ All original skills have been created based off of use in project design and dev
 To install this marketplace, open Claude Code and enter the following:
 
 ```bash
-/plugin marketplace add https://github.com/Product-Designs/productdesigner-marktplace.git
+/plugin marketplace add https://github.com/Product-Designs/productdesigner-marketplace.git
 ```
 
 1. Once installed, enter the `/plugin` command to manage Claude Code plugins.
