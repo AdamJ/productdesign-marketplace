@@ -6,8 +6,6 @@
   },
   "metadata": {
     "description": "A marketplace for product design and development plugins to enhance your workflow and productivity.",
-    "categories": ["Design", "Development", "Productivity", "Documentation", "Architecture", "Portfolio"],
-    "tags": ["product design", "development", "productivity", "documentation", "architecture", "portfolio"],
     "version": "1.0.0"
   },
   "plugins": [
