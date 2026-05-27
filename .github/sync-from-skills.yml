@@ -1,0 +1,47 @@
+name: Sync from Skills
+
+on:
+  repository_dispatch:
+    types: [skills-released]
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Validate payload version
+        run: |
+          if [ -z "${{ github.event.client_payload.version }}" ]; then
+            echo "Error: version missing from client_payload"
+            exit 1
+          fi
+
+      - name: Update marketplace.json version
+        env:
+          PLUGIN_VERSION: ${{ github.event.client_payload.version }}
+        run: |
+          jq --arg v "$PLUGIN_VERSION" \
+            '(.plugins[] | select(.name == "productdesigner") | .version) = $v' \
+            .claude-plugin/marketplace.json > tmp.json && mv tmp.json .claude-plugin/marketplace.json
+
+      - name: Commit and tag
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add .claude-plugin/marketplace.json
+          git commit -m "chore: sync productdesigner skills to v${{ github.event.client_payload.version }}"
+          git tag "v${{ github.event.client_payload.version }}"
+          git push
+          git push origin "v${{ github.event.client_payload.version }}" || echo "Tag already exists, skipping"
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: "v${{ github.event.client_payload.version }}"
+          name: "v${{ github.event.client_payload.version }}"
+          body: "Synced productdesigner skills to v${{ github.event.client_payload.version }}"
+          token: ${{ secrets.GITHUB_TOKEN }}
