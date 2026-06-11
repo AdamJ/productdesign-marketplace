@@ -1,8 +1,8 @@
 {
-  "name": "productdesigner-marketplace",
+  "name": "productdesign-marketplace",
   "owner": {
     "name": "Adam Jolicoeur",
-    "email": "adam@productdesigns.net"
+    "email": "contact@adamjolicoeur.com"
   },
   "metadata": {
     "description": "A marketplace for product design and development plugins to enhance your workflow and productivity.",
@@ -10,10 +10,10 @@
   },
   "plugins": [
     {
-      "name": "productdesigner",
+      "name": "productdesign-skills",
       "source": {
         "source": "url",
-        "url": "https://github.com/Product-Designs/productdesigner.git"
+        "url": "https://github.com/AdamJ/productdesign-skills.git"
       },
       "description": "A set of skills to assist with product design tasks and workflows, including best practices, templates, and guidance for creating high-quality designs.",
       "version": "4.0.0",

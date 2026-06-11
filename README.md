@@ -9,15 +9,15 @@ All original skills have been created based off of use in project design and dev
 To install this marketplace, open Claude Code and enter the following:
 
 ```bash
-/plugin marketplace add https://github.com/Product-Designs/productdesigner-marketplace.git
+/plugin marketplace add https://github.com/AdamJ/productdesign-marketplace.git
 ```
 
 1. Once installed, enter the `/plugin` command to manage Claude Code plugins.
-2. Cycle to the "Marketplaces" tab and key down to the **productdesigner-marketplace**.
+2. Cycle to the "Marketplaces" tab and key down to the **productdesign-marketplace**.
   a. Verify that auto-updates are enabled.
 3. Enter "Browser Plugins" to review available plugins.
   a. If you have already installed plugins from this marketplace, be sure to enter the "Update marketplace" option first, as skills may have been added or changed.
-4. If you ever need to disable/remove the **productdesigner-marketplace**, you may do so by selecting "Remove marketplace" and following any subsequent prompts.
+4. If you ever need to disable/remove the **productdesign-marketplace**, you may do so by selecting "Remove marketplace" and following any subsequent prompts.
 
 ## Licensing
 
