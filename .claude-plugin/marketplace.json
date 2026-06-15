@@ -1,23 +1,174 @@
 {
-  "name": "productdesign-marketplace",
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "productdesigner",
+  "description": "Claude Code skills for product designers and PMs — install only what you need.",
   "owner": {
     "name": "Adam Jolicoeur",
     "email": "contact@adamjolicoeur.com"
   },
   "metadata": {
-    "description": "A marketplace for product design and development plugins to enhance your workflow and productivity.",
-    "version": "4.0.0"
+    "version": "2.0.0"
   },
   "plugins": [
     {
-      "name": "productdesign-skills",
-      "source": {
-        "source": "url",
-        "url": "https://github.com/AdamJ/productdesign-skills.git"
+      "name": "frontend-design",
+      "displayName": "Frontend Design",
+      "description": "Create distinctive, production-grade frontend interfaces with high design quality. Generates creative, polished code that avoids generic AI aesthetics.",
+      "category": "design",
+      "keywords": ["frontend", "ui", "design", "react", "css", "components"],
+      "license": "MIT",
+      "homepage": "https://github.com/AdamJ/productdesign-skills/tree/main/skills/frontend-design",
+      "repository": "https://github.com/AdamJ/productdesign-skills",
+      "author": {
+        "name": "Adam Jolicoeur",
+        "email": "contact@adamjolicoeur.com"
       },
-      "description": "A set of skills to assist with product design tasks and workflows, including best practices, templates, and guidance for creating high-quality designs.",
-      "version": "4.0.0",
-      "strict": true
+      "source": {
+        "source": "github",
+        "repo": "AdamJ/productdesign-skills"
+      },
+      "strict": false,
+      "skills": ["./skills/frontend-design"]
+    },
+    {
+      "name": "interactive-arch-diagram",
+      "displayName": "Interactive Architecture Diagram",
+      "description": "Generate fully self-contained interactive HTML architecture diagrams with zoom, click-through, and detail panels for any software project.",
+      "category": "development",
+      "keywords": ["architecture", "diagram", "interactive", "visualization", "html"],
+      "license": "MIT",
+      "homepage": "https://github.com/AdamJ/productdesign-skills/tree/main/skills/interactive-diagram",
+      "repository": "https://github.com/AdamJ/productdesign-skills",
+      "author": {
+        "name": "Adam Jolicoeur",
+        "email": "contact@adamjolicoeur.com"
+      },
+      "source": {
+        "source": "github",
+        "repo": "AdamJ/productdesign-skills"
+      },
+      "strict": false,
+      "skills": ["./skills/interactive-diagram"]
+    },
+    {
+      "name": "mcp-builder",
+      "displayName": "MCP Builder",
+      "description": "Guide for creating high-quality MCP (Model Context Protocol) servers with best practices and templates. Covers Python (FastMCP) and Node/TypeScript (MCP SDK).",
+      "category": "development",
+      "keywords": ["mcp", "model-context-protocol", "server", "api", "integration"],
+      "license": "MIT",
+      "homepage": "https://github.com/AdamJ/productdesign-skills/tree/main/skills/mcp-builder",
+      "repository": "https://github.com/AdamJ/productdesign-skills",
+      "author": {
+        "name": "Adam Jolicoeur",
+        "email": "contact@adamjolicoeur.com"
+      },
+      "source": {
+        "source": "github",
+        "repo": "AdamJ/productdesign-skills"
+      },
+      "strict": false,
+      "skills": ["./skills/mcp-builder"]
+    },
+    {
+      "name": "mcp-server-scaffolding",
+      "displayName": "MCP Server Scaffolding",
+      "description": "Scaffold MCP server projects with correct schema, validation, and deployment configuration — prevents common errors on first run.",
+      "category": "development",
+      "keywords": ["mcp", "scaffolding", "server", "boilerplate", "setup"],
+      "license": "MIT",
+      "homepage": "https://github.com/AdamJ/productdesign-skills/tree/main/skills/mcp-server-scaffolding",
+      "repository": "https://github.com/AdamJ/productdesign-skills",
+      "author": {
+        "name": "Adam Jolicoeur",
+        "email": "contact@adamjolicoeur.com"
+      },
+      "source": {
+        "source": "github",
+        "repo": "AdamJ/productdesign-skills"
+      },
+      "strict": false,
+      "skills": ["./skills/mcp-server-scaffolding"]
+    },
+    {
+      "name": "portfolio-case-study-writer",
+      "displayName": "Portfolio Case Study Writer",
+      "description": "Write and refine portfolio case studies for product designers and PMs. Handles audience targeting, narrative structure, voice, and output format.",
+      "category": "documentation",
+      "keywords": ["portfolio", "case-study", "writing", "product-design", "ux"],
+      "license": "MIT",
+      "homepage": "https://github.com/AdamJ/productdesign-skills/tree/main/skills/portfolio-case-study-generator",
+      "repository": "https://github.com/AdamJ/productdesign-skills",
+      "author": {
+        "name": "Adam Jolicoeur",
+        "email": "contact@adamjolicoeur.com"
+      },
+      "source": {
+        "source": "github",
+        "repo": "AdamJ/productdesign-skills"
+      },
+      "strict": false,
+      "skills": ["./skills/portfolio-case-study-generator"]
+    },
+    {
+      "name": "syncing-project-documentation",
+      "displayName": "Syncing Project Documentation",
+      "description": "Update README, CLAUDE.md, and CHANGELOG after code changes, architectural updates, or feature additions. Prevents partial doc updates under time pressure.",
+      "category": "documentation",
+      "keywords": ["documentation", "readme", "changelog", "claude-md", "sync"],
+      "license": "MIT",
+      "homepage": "https://github.com/AdamJ/productdesign-skills/tree/main/skills/synching-project-documentation",
+      "repository": "https://github.com/AdamJ/productdesign-skills",
+      "author": {
+        "name": "Adam Jolicoeur",
+        "email": "contact@adamjolicoeur.com"
+      },
+      "source": {
+        "source": "github",
+        "repo": "AdamJ/productdesign-skills"
+      },
+      "strict": false,
+      "skills": ["./skills/synching-project-documentation"]
+    },
+    {
+      "name": "accessibility-audit",
+      "displayName": "Accessibility Audit",
+      "description": "Audit components, pages, and designs against WCAG 2.1 AA. Outputs a prioritized remediation checklist with code-level fixes for React, HTML, CSS tokens, and Eleventy.",
+      "category": "design",
+      "keywords": ["accessibility", "wcag", "a11y", "audit", "contrast", "aria"],
+      "license": "MIT",
+      "homepage": "https://github.com/AdamJ/productdesign-skills/tree/main/skills/accessibility-audit",
+      "repository": "https://github.com/AdamJ/productdesign-skills",
+      "author": {
+        "name": "Adam Jolicoeur",
+        "email": "contact@adamjolicoeur.com"
+      },
+      "source": {
+        "source": "github",
+        "repo": "AdamJ/productdesign-skills"
+      },
+      "strict": false,
+      "skills": ["./skills/accessibility-audit"]
+    },
+    {
+      "name": "organizational-docs-writer",
+      "displayName": "Organizational Docs Writer",
+      "description": "Create and update organizational documents — READMEs, API docs, user guides, changelogs, PRDs — with consistent formatting and house style.",
+      "category": "documentation",
+      "keywords": ["documentation", "writing", "prd", "api-docs", "readme", "changelog"],
+      "license": "MIT",
+      "homepage": "https://github.com/AdamJ/productdesign-skills/tree/main/skills/organizational-docs-writer",
+      "repository": "https://github.com/AdamJ/productdesign-skills",
+      "author": {
+        "name": "Adam Jolicoeur",
+        "email": "contact@adamjolicoeur.com"
+      },
+      "source": {
+        "source": "github",
+        "repo": "AdamJ/productdesign-skills"
+      },
+      "strict": false,
+      "skills": ["./skills/organizational-docs-writer"]
     }
   ]
 }
